@@ -1,0 +1,242 @@
+
+
+ Parallel Execution: Process Information
+ ==============================================================================
+ Rank   Node Name                              NodeID   MyNodeRank  NodeMaster
+    0   node03                                    0          0          0
+    1   node03                                    0          1         -1
+    2   node03                                    0          2         -1
+    3   node03                                    0          3         -1
+ ==============================================================================
+
+
+May use up to 7598MB of RAM as shared memory on node 0
+
+ *******************************************************************************
+ *                                                                             *
+ *  --------------------------------                                           *
+ *   Amsterdam Modeling Suite (AMS)              2025.105                      *
+ *  --------------------------------                                           *
+ *                                               r251010 2025-10-10 a160ca14   *
+ *                                                                             *
+ *                                                                             *
+ *                              =================                              *
+ *                              |               |                              *
+ *                              |     A M S     |                              *
+ *                              |               |                              *
+ *                              =================                              *
+ *                                                                             *
+ *                                                                             *
+ *   Online information and documentation:  https://www.scm.com/support/       *
+ *   E-mail:  support@scm.com   info@scm.com                                   *
+ *                                                                             *
+ *   Scientific publications using AMS results must be properly referenced     *
+ *   See the User Manuals (or the web site) for recommended citations          *
+ *   The terms and conditions of the End User License Agreement apply to       *
+ *   the use of AMS, https://www.scm.com/license-terms/                        *
+ *                                                                             *
+ ***********************  x86_64_linux_intel / openmpi  ************************
+ 
+ Licensed to: Prof. Lucas Ducati / University of Sao Paulo, Chemistry Institute / Sao Paulo / BRAZIL 2026-02-17 14:54:11
+ SCM User ID: u19917
+  
+ AMS 2025.105  RunTime: Dec03-2026 11:52:10  ShM Nodes: 1  Procs: 4
+
+ AMS jobname: pyrroH2OOH_patrick_pbe0-d3bj_cosmo_tzp
+ AMS jobid  : 640872108
+
+ Start   directory: /tmp/hugo/pyrroH2OOH_patrick_pbe0-d3bj_cosmo_tzp_20760/
+ Results directory: /tmp/hugo/pyrroH2OOH_patrick_pbe0-d3bj_cosmo_tzp_20760/pyrroH2OOH_patrick_pbe0-d3bj_cosmo_tzp.results/
+ Scratch directory: /scratch/hugo/pyrroH2OOH_patrick_pbe0-d3bj_cosmo_tzp_20760/amstmp_pyrroH2OOH_patrick_pbe0-d3bj_cosmo_tzp_kid0.640872108/
+
+
+ Communication costs MPI_COMM_WORLD:      0.500 usec per message,   0.0064 usec per 8-byte item
+ Communication costs for intra-node:      0.494 usec per message,   0.0068 usec per 8-byte item
+
+ RNG seed: -579607241 1281470577 399810943 -183614555 28657540 452607673 1451382753 1076282944
+
+
+
+                      ************************************************************************
+                      *  ADF 2025.105  RunTime: Dec03-2026 11:52:10  ShM Nodes: 1  Procs: 4  *
+                      ************************************************************************
+  
+
+       ***************************
+       *  GEOMETRY OPTIMIZATION  *
+       ***************************
+
+Optimization Method                    Quasi Newton
+Optimization Coordinates               Delocalized Coordinates
+Optimize lattice                       F
+ 
+ ------------------------------------------------------
+ Convergence criteria (Hartree,Angstrom)
+ ------------------------------------------------------
+ Maximum gradient               0.000150000000
+ Maximum rms gradient           0.000100000000
+ Maximum step allowed           0.001000000000
+ Maximum rms step allowed       0.000666666667
+ Maximum energy change allowe   0.000047000000
+ Maximum stress energy allowe   0.000050000000
+ 
+Initial model Hessian                  Automatic Hessian
+ 
+------------------------------------
+Quasi-Newton Optimizer Parameters
+------------------------------------
+Hessian Update Method                  BFGS
+Maximum number of steps                  282
+First GDIIS cycle                          0
+Maximum GDIIS vectors                      0
+Trust radius (bohr)                        0.200000
+Trust radius varies                        T
+Constraints converged at all steps         T
+Use projector                              T
+ 
+ Rigid motions settings for: old optimizer
+ Atomic rotations (x,y,z):     T T T
+ Atomic translations (x,y,z):  T T T
+ Tolerance:                  1.000000000000000E-006
+ 
+--------
+Geometry
+--------
+Formula: C8H27N6O4Pt2
+Atoms
+  Index Symbol   x (angstrom)   y (angstrom)   z (angstrom)
+      1     Pt     3.33625193     2.35506444     3.22835583
+      2     Pt     2.30493185     3.38922895     1.06361189
+      3      O     1.10415589     1.78220618     1.00334657
+      4      O     3.74659495     2.41061709     0.06193656
+      5      N     2.24082908     0.75587489     2.71061372
+      6      N     4.79989045     1.76443375     1.99440124
+      7      N     1.85858388     2.86963452     4.57529711
+      8      N     4.52918319     3.92520692     3.83536969
+      9      N     0.77282180     4.41570894     1.92190036
+     10      N     3.46889250     5.05613258     0.96791826
+     11      C     1.34245621     0.78328350     1.77162592
+     12      C     0.56102974    -0.48406785     1.69257908
+     13      C     1.41180209    -1.44256228     2.52610992
+     14      C     2.24443731    -0.52559519     3.42716265
+     15      C     4.69514310     1.83060353     0.69916290
+     16      C     5.81040484     1.12483186     0.00429264
+     17      C     6.82066521     0.93170228     1.13509384
+     18      C     5.96371312     0.96558469     2.40104972
+     19      H    -0.42205125    -0.29442871     2.13259016
+     20      H     0.41235124    -0.78934418     0.65860958
+     21      H     0.81537995    -2.14392847     3.10425444
+     22      H     2.07361589    -2.00996310     1.87239930
+     23      H     1.80697075    -0.38876857     4.41770360
+     24      H     3.26453160    -0.88626823     3.55188384
+     25      H     5.41341963     0.17778833    -0.37336103
+     26      H     6.17636325     1.69869232    -0.84485938
+     27      H     7.38384496     0.00572389     1.04927079
+     28      H     7.52278116     1.76533913     1.14846732
+     29      H     5.62947335    -0.03356031     2.69469953
+     30      H     6.46391133     1.42703984     3.24994601
+     31      H     2.12606137     2.40592373     5.44317061
+     32      H     0.94309590     2.51413857     4.31798099
+     33      H     1.75966910     3.85784619     4.78470019
+     34      H     4.05289995     4.78355722     4.09342499
+     35      H     5.00435573     3.58113006     4.66944748
+     36      H     5.24944137     4.15795362     3.15839155
+     37      H     0.36803697     5.05216163     1.23793512
+     38      H     0.02707824     3.78336359     2.20126317
+     39      H     1.01995610     4.98214355     2.72656227
+     40      H     3.12325485     5.66603070     0.22945631
+     41      H     4.42608462     4.82115145     0.71858113
+     42      H     3.49658565     5.61978388     1.81112477
+     43      O     4.12825640     1.48499654     4.86308005
+     44      H     0.63959343     3.51593816    -1.21500506
+     45      H     2.03752325     3.88352188    -1.70706721
+     46      O     1.40623020     4.06544525    -0.99579446
+     47      H     4.46785784     0.61533325     4.61838605
+ 
+Total System Charge             3.00000
+ 
+ 
+----------------
+ADF Engine Input
+----------------
+ 
+ Basis
+ Type TZP
+ Core None
+ End
+ XC
+ Hybrid PBE0
+ Dispersion Grimme3 BJDAMP
+ End
+ Solvation
+ Solv Name=water
+ End
+ NumericalQuality Good
+ Relativity
+ Formalism  ZORA
+ Level Scalar
+ End
+ 
+
+ Title: *** (NO TITLE) ***
+
+ Using automatic Hessian for delocalized coordinates.
+ *** GO1_GOStep1 ***
+
+ SOLVATION
+-------------------------------------------
+
+  The Delley construction of COSMO surface surface is calculated
+
+       Division Level for Surface Triangles (NDIV)                  3
+       Final Division Level for Triangles (NFDIV)                   1
+       Radius of the Solvent (RSOL)                           1.93000 angstr
+  Dielectric Constant (EPSL)                                 78.39000
+
+       COSMO equation is solved iteratively-               conjugate-gradient
+
+       Maximun of Iterations for Charges (NCIX)                  1000
+       Criterion for Charge convergence (CCNV)                1.0E-08
+
+  COSMO charges included variationally in SCF
+
+       COSMO included at every SCF cycle
+
+  Geometry-dependent empirical factor                         0.00000
+
+  C-Matrix calculated in cspmtx
+
+  In cspmtx, C-Matrix calculated using fitted potential
+
+-------------------------------------------
+
+
+
+ -------------------------------------------
+  COSMO surface
+  Area             =         1080.048
+  Volume           =         2506.415
+  Number of Points =         2663
+ -------------------------------------------
+ 
+ RIHartreeFock Dependency: number of modified vectors: 34
+ cosmo_calcen: 0.5 (esolb+esolc) (Hartrees) =   -0.576416
+
+ Solvation energy (screening term,uncorrected) =   -361.706661 kcal/mol
+
+ Solvation energy (dispersion and cavitation terms) =      2.019606 kcal/mol
+ Solvation Energy Contributions (Hartrees)
+          esola   esolb+esolc
+     0.57641619   -1.15283239
+ esol last cycle   -0.57641619
+  
+ Hartree-Fock exchange energy:  -832.256271822370
+ cosmo_calcen: 0.5 (esolb+esolc) (Hartrees) =   -0.576416
+
+ Solvation energy (screening term,uncorrected) =   -361.706657 kcal/mol
+
+ Solvation energy (dispersion and cavitation terms) =      2.019606 kcal/mol
+ Solvation Energy Contributions (Hartrees)
+          esola   esolb+esolc
+     0.57641619   -1.15283237
+ esol last cycle   -0.57641619
